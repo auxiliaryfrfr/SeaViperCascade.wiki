@@ -16,8 +16,6 @@ Do not rely on it for critical credential storage or general use until a stable 
 
 - [[Current Project Status]]
 - [[Known Bugs and Limitations]]
-- [[Installation Guide]]
-- [[Developer Guide]]
 - [[Mobile Sync Guide]]
 - [[Recovery System Guide]]
 - [[CSV Import Guide]]

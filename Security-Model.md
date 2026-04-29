@@ -1,8 +1,15 @@
 # Security Model
 
-SeaViperCascade is a local-first password manager and automation project.
-
 This page summarizes the intended security posture of the project.
+
+Some specifics about the security architecture:
+
+- Local encrypted vault SQLite database with AES-256-GCM encryption.
+- Zero-knowledge authentication model.
+- Memory-only active encryption key handling with session revoke lock behavior.
+- Canary-based unlock validation.
+- Account CRUD with encrypted fields.
+- Password generator with configurable policy defaults.
 
 ## Local-First Design
 

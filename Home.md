@@ -21,7 +21,6 @@ Do not rely on it for critical credential storage or general use until a stable 
 - [[Recovery System Guide]]
 - [[CSV Import Guide]]
 - [[Automation Engine Guide]]
-- [[Security Model]]
 
 ## Repository
 

@@ -6,7 +6,7 @@ SVC  is a local-first password manager and password-changing automation project.
 
 This wiki tracks the current state of the app, what works, what is still being tested, known limitations, setup notes, and future documentation for contributors.
 
-## Current Status
+## Disclaimer
 
 The project is publicly available for development, testing, transparency, and contributor collaboration ONLY.
 

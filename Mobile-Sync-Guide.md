@@ -17,7 +17,7 @@ Known current concern:
 - QR links may fail if they point to the wrong network adapter or a non-reachable local IP.
 - Mobile sessions are intentionally restricted and should not have full admin access.
 
-## Security Model
+## Security Concerns
 
 Mobile sync should be treated as a limited session, not a full desktop/admin session.
 

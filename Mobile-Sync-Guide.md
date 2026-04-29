@@ -4,6 +4,8 @@ Mobile sync is intended to let a mobile device temporarily connect to the local 
 
 This feature is still being tested and should not be considered stable yet.
 
+This is a temporary feature as a mobile app is intended to replace it in the future.
+
 ## Current Status
 
 Mobile sync exists in the project, but its behavior still needs end-to-end verification.
@@ -52,6 +54,6 @@ Expected behavior:
 
 ## Known Issues
 
-Mobile Sync currently needs more testing.
+Mobile sync currently needs more testing.
 
 The app may generate or expose a QR link that does not work correctly depending on the active network adapter or server binding mode.

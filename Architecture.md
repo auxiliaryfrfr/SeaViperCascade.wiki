@@ -71,3 +71,7 @@ Security-sensitive areas still needing review:
 - Automation engine
 - Vault persistence
 - Import/export handling
+
+### Notes
+- The recovery code should be stored offline.
+- If you lose both master password and recovery code, vault decryption is not possible by design.

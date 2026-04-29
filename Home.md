@@ -14,6 +14,7 @@ Do not rely on it for critical credential storage or general use until a stable 
 
 ## Wiki Pages
 
+- [[Architecture]]
 - [[Current Project Status]]
 - [[Known Bugs and Limitations]]
 - [[Mobile Sync Guide]]
@@ -21,8 +22,6 @@ Do not rely on it for critical credential storage or general use until a stable 
 - [[CSV Import Guide]]
 - [[Automation Engine Guide]]
 - [[Security Model]]
-- [[Roadmap]]
-- [[Troubleshooting]]
 
 ## Repository
 

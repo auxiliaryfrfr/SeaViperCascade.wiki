@@ -17,24 +17,6 @@ The current beta build has been verified to:
 - Pass current automated tests
 - Package as a Windows Electron installer
 
-## Recently Fixed
-
-The following major issues were identified and fixed:
-
-- Unauthenticated recovery import vulnerability
-- Unsafe default LAN exposure
-- Overly permissive CORS policy
-- Mobile QR token over-privilege
-- Recovery reset session persistence vulnerability
-- Unsafe URL validation and automation target risks
-- Automation job exposure and secret persistence risks
-- Raw internal error leakage
-- Weak CSV/logo/theme/recovery input limits
-- Missing security headers and CSP protections
-- Recovery PDF file handling and persistence risks
-- better-sqlite3 / Electron runtime compatibility issues
-- Node runtime and contributor build inconsistency
-
 ## Still Needs Work
 
 The following areas need proper end-to-end testing and/or fixes:
